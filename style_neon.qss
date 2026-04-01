@@ -45,17 +45,17 @@
 #FxSlotsExpanded,
 #MicDuckingContainer, #MicAuxUnit, #MicAuxAddFrame,
 #Sampler, #SamplerMini {
-  border-top: 1px solid #111111;
-  border-left: 1px solid #050505;
-  border-bottom: 1px solid #000000;
-  border-right: 1px solid #030303;
+  border-top: 1px solid #113333;
+  border-left: 1px solid #113333;
+  border-bottom: 1px solid #0a2222;
+  border-right: 1px solid #113333;
   border-radius: 1px;
   border-bottom-left-radius: 2px;
   }
   #MixerDecks[highlight="1"] {
     border-top-right-radius: 0px;
     border-bottom-right-radius: 1px;
-    border-right: 1px solid #000000;
+    border-right: 1px solid #0a2222;
   }
 
 /* dim 1st-level containers */
@@ -80,10 +80,10 @@
 #LibrarySplitter::handle,
 #LibraryFeatureControls,
 QAbstractScrollArea::corner {
-  border-top: 1px solid #050505;
-  border-right: 1px solid #030303;
-  border-bottom: 1px solid #000000;
-  border-left: 1px solid #030303;
+  border-top: 1px solid #113333;
+  border-right: 1px solid #113333;
+  border-bottom: 1px solid #0a2222;
+  border-left: 1px solid #113333;
   border-radius: 1px;
   background-color: #000000;
   }
@@ -129,7 +129,7 @@ QAbstractScrollArea::corner {
     }
     #PreviewDeckRightSpacer,
     #SearchTreeSpacer {
-      border-right: 1px solid #000000;
+      border-right: 1px solid #0a2222;
       background-color: transparent;
       }
       #PreviewDeckRightSpacer {
@@ -157,25 +157,25 @@ QAbstractScrollArea::corner {
 #OverviewBoxMini,
 #KeyText,
 WCueMenuPopup #CueLabelEdit {
-  border-top: 1px solid #000000;
-  border-left: 1px solid #000000;
-  border-bottom: 1px solid #050505;
-  border-right: 1px solid #050505;
+  border-top: 1px solid #0a2222;
+  border-left: 1px solid #0a2222;
+  border-bottom: 1px solid #113333;
+  border-right: 1px solid #113333;
   background-color: #000000;
   }
 WTrackTableView,
 WLibraryTextBrowser,
 WLibrarySidebar,
 WSearchLineEdit {
-  border-top: 1px solid #000;
-  border-left: 1px solid #000;
-  border-bottom: 1px solid #050505;
-  border-right: 1px solid #000000;
+  border-top: 1px solid #0a2222;
+  border-left: 1px solid #0a2222;
+  border-bottom: 1px solid #113333;
+  border-right: 1px solid #0a2222;
   }
   WLibraryTextBrowser {
     margin-top: 1px;
     padding: 5px 0px 0px 8px;
-    border-top: 1px solid #050505;
+    border-top: 1px solid #113333;
   }
 
   #WaveformsFrame,
@@ -202,23 +202,23 @@ WSearchLineEdit {
     #DeckSettingsContainer,
     #DeckSettingsContainerCompact,
     #SamplerSettingsContainer {
-      border-top: 1px solid #000000;
-      border-bottom: 1px solid #050505;
+      border-top: 1px solid #0a2222;
+      border-bottom: 1px solid #113333;
       }
       #DeckSettings,
       #SamplerSettings {
-        border-top: 1px solid #050505;
-        border-bottom: 1px solid #050505;
+        border-top: 1px solid #113333;
+        border-bottom: 1px solid #113333;
       }
 
 /* fillers */
 #FxRackFillerL,
 #FxRackFillerR,
 #MicAuxRackFiller {
-  border-top: 1px solid #050505;
-  border-left: 1px solid #030303;
-  border-bottom: 1px solid #000000;
-  border-right: 1px solid #030303;
+  border-top: 1px solid #113333;
+  border-left: 1px solid #113333;
+  border-bottom: 1px solid #0a2222;
+  border-right: 1px solid #113333;
   border-radius: 1px;
   background-color: #000000;
   }
@@ -231,18 +231,18 @@ WSearchLineEdit {
   background-color: #000000;
   }
   #LatencyMeterBox[highlight="0"] {
-    border: 1px solid #000000;
+    border: 1px solid #0a2222;
   }
   #LatencyMeterBox[highlight="1"] {
     border: 1px solid #FFFF55;
   }
 
 #WaveformsContainer {
-  border-bottom: 1px solid #000000;
+  border-bottom: 1px solid #0a2222;
 }
 
 #FxParametersFocusBg {
-  border: 1px solid #257B82;
+  border: 1px solid #55ffff;
   background-color: rgba(0,0,1,50);
 }
 
@@ -302,16 +302,16 @@ WSearchLineEdit {
   #DeckRateSeparatorCompact,
   #FxMixerSeparatorCollapsed,
   #FxSlotSeparatorH {
-    border-left: 1px solid #000000;
-    border-right: 1px solid #111111;
+    border-left: 1px solid #0a2222;
+    border-right: 1px solid #113333;
   }
   #MainMixerSeparator {
-    border-left: 1px solid #000000;
-    border-right: 1px solid #000000;
+    border-left: 1px solid #0a2222;
+    border-right: 1px solid #0a2222;
   }
   #FxSlotSeparatorH {
-    border-top: 1px solid #000000;
-    border-bottom: 1px solid #111111;
+    border-top: 1px solid #0a2222;
+    border-bottom: 1px solid #113333;
   }
 
   #FxFlowIndicatorCollapsed {
@@ -329,7 +329,7 @@ WSearchLineEdit {
 #ExpandingBottomBorder {
   /* border shows up if we set a bg color... */
   background-color: transparent;
-  border-bottom: 1px solid #000000;
+  border-bottom: 1px solid #0a2222;
 }
 
 #PreviewPlayBox {
@@ -347,7 +347,7 @@ WTrackProperty[selected="true"],
   }
   WTrackProperty:hover[selected="true"],
   WTrackProperty[selected="true"] {
-    background-color: #181819;
+    background-color: #000000;
   }
   #BpmTap[pressed="true"],
   WTrackProperty[selected="true"] {
@@ -359,7 +359,7 @@ WTrackProperty[selected="true"],
   track menu is opened.
 #TitleText[highlight="1"]:hover, #TitleTextSmall[highlight="1"]:hover,
 #ArtistText[highlight="1"]:hover, #ArtistTextSmall[highlight="1"]:hover {
-  background-color: #050505;
+  background-color: #000000;
   border-radius: 1px;
 }
 */
@@ -650,12 +650,12 @@ WTrackProperty[selected="true"],
 WBeatSpinBox,
 #spinBoxTransition {
   selection-color: #55ffff;
-  selection-background-color: #222200;
+  selection-background-color: #004455;
   }
   WBeatSpinBox:focus,
   #spinBoxTransition:focus,
   #LibraryBPMSpinBox:focus  {
-    selection-color: #000000;
+    selection-color: #55ffff;
     selection-background-color: #55ffff;
   }
 WBeatSpinBox {
@@ -966,7 +966,7 @@ WEffectSelector:!editable:on {
       min-width: 0px;
       max-width: 0px;
       border-right: 1px solid #292929;
-      border-left: 1px solid #000000;
+      border-left: 1px solid #0a2222;
       background: transparent;
     }
 
@@ -997,14 +997,14 @@ WEffectSelector:!editable:on {
       }
 
     #SamplerGainPflVu_Container {
-      border-top: 1px solid #000000;
+      border-top: 1px solid #0a2222;
       border-right: 1px solid #292929;
-      border-left: 1px solid #000000;
+      border-left: 1px solid #0a2222;
       border-top-right-radius: 1px;
       }
       #SamplerGainPflVu {
         border-top: 1px solid #2c2c2c;
-        border-right: 1px solid #000000;
+        border-right: 1px solid #0a2222;
         border-left: 1px solid #292929;
         padding-bottom: 2px;
         }
@@ -1600,7 +1600,7 @@ WPushButton#FxToggleButton[displayValue="0"],
 WBeatSpinBox,
 WBeatSpinBox::up-button,
 WBeatSpinBox::down-button {
-  background-color: #050505;
+  background-color: #000000;
   }
   /* dim buttons in top-level containers */
   #LoopControls WPushButton[displayValue="0"],
@@ -1613,12 +1613,12 @@ WBeatSpinBox::down-button {
   WPushButton#LoopActivate[displayValue="0"], /* in compact deck */
   WTrackTableViewHeader,
   WTrackTableViewHeader::section {
-    background-color: #050505;
+    background-color: #000000;
   }
   /* make Fx parameter buttons brighter so they stand out in 'fx focus' mode
     (parameters row of focused effect is marked = dark bg, colored border) */
   WPushButton#FxParameterButton[displayValue="0"] {
-    background-color: #0a0a0a;
+    background-color: #000000;
   }
 
   /* even buttons in 2nd level containers */
@@ -1653,7 +1653,7 @@ WBeatSpinBox::down-button {
   #spinBoxTransition::down-button,
   QPushButton#pushButtonAutoDJ:enabled:!checked,
   #LibraryFeatureControls QPushButton:enabled {
-    background-color: #222;
+    background-color: #000000;
   }
   /* dark buttons in toolbar */
   #ToolBar WPushButton[displayValue="0"],
@@ -1743,7 +1743,7 @@ WBeatSpinBox::down-button:pressed,
 
 WPushButton#FxSuperLinkButton[value="0"],
 WPushButton#FxSuperLinkInvertButton[displayValue="0"] {
-  background-color: #333;
+  background-color: #000000;
   }
   #FxSuperLinkInvertButton[displayValue="1"] {
     background-color: #550000;
@@ -2576,8 +2576,8 @@ WCueMenuPopup #CueSavedLoopButton:checked {
 WCueMenuPopup #CueLabelEdit {
   /*border: 1px solid #55ffff;*/
   border-radius: 0px;
-  background-color: #000;
-  selection-color: #000000;
+  background-color: #000000;
+  selection-color: #55ffff;
   selection-background-color: #55ffff;
   padding: 2px;
 }
@@ -2632,9 +2632,9 @@ WLibrarySidebar {
   * shapes in star rating delegate
   * focus border of Cover Art and Color delegates
    > See src/library/coverartdelegate.cpp: "option.palette.highlightedText().color();" */
-  selection-color: #000000;
+  selection-color: #55ffff;
   /* background of Color delegate in selected row */
-  selection-background-color: #333300;
+  selection-background-color: #004455;
 }
 WLibrarySidebar {
   outline: none;
@@ -2650,7 +2650,7 @@ WTrackTableView::item:selected,
    color: #55ffff;*/
   /* This is not required for painting the background,
      but it is for applying the focus outline. */
-  background-color: #333300;
+  background-color: #004455;
   }
   /* Highlight currentIndex which can be moved with Ctrl + arrow keys */
   WTrackTableView::item:!selected:focus {
@@ -2705,7 +2705,7 @@ WLibrary QPlainTextEdit,
 /* Track label inline editor in decks and samplers */
 WTrackPropertyEditor {
   color: #ddd;
-  selection-color: #000000;
+  selection-color: #55ffff;
   selection-background-color: #55ffff;
   border: 1px solid #55ffff;
   border-radius: 0px;
@@ -2760,7 +2760,7 @@ WTrackPropertyEditor {
 /*********** table header styles *********************************/
 
 WTrackTableViewHeader {
-  border-bottom-right-radius: 1px solid #000;
+  border-bottom-right-radius: 1px solid #0a2222;
   outline: none;
 }
 
@@ -2819,7 +2819,7 @@ WSearchLineEdit QAbstractScrollArea QScrollBar {
     height: 15px;
     border-top-left-radius: 0px;
     border-top-right-radius: 0px;
-    background-color: #000;
+    background-color: #000000;
   }
   #LibraryContainer QScrollBar:vertical,
   WEffectSelector QAbstractScrollArea QScrollBar:vertical,
@@ -2831,10 +2831,10 @@ WSearchLineEdit QAbstractScrollArea QScrollBar {
     border-top-left-radius: 0px;
     border-bottom-left-radius: 0px;
     color: #33aaaa;
-    background-color: #000;
+    background-color: #000000;
   }
   #LibraryContainer QScrollBar:vertical {
-    border-top: 1px solid #050505;
+    border-top: 1px solid #113333;
   }
   /* catch scroll bar of focused treeview like this:
   WLibrarySidebar:focus QScrollBar:vertical {
@@ -2844,7 +2844,7 @@ WSearchLineEdit QAbstractScrollArea QScrollBar {
   WEffectChainPresetSelector QAbstractScrollArea QScrollBar::handle:horizontal,
   WEffectChainPresetButton QMenu QAbstractScrollArea QScrollBar::handle:horizontal,
   WSearchLineEdit QAbstractScrollArea QScrollBar::handle:horizontal {
-    background-color: #333338;
+    background-color: #004455;
     min-width: 25px;
   }
   #LibraryContainer QScrollBar::handle:vertical,
@@ -2852,7 +2852,7 @@ WSearchLineEdit QAbstractScrollArea QScrollBar {
   WEffectChainPresetSelector QAbstractScrollArea QScrollBar::handle:vertical,
   WEffectChainPresetButton QMenu QAbstractScrollArea QScrollBar::handle:vertical,
   WSearchLineEdit QAbstractScrollArea QScrollBar::handle:vertical {
-    background-color: #333338;
+    background-color: #004455;
     min-height: 25px;
   }
 
@@ -2869,7 +2869,7 @@ WSearchLineEdit QAbstractScrollArea QScrollBar::add-page,
 WSearchLineEdit QAbstractScrollArea QScrollBar::sub-page {
   min-width: 15px;
   min-height: 15px;
-  background-color: #000;
+  background-color: #000000;
   border-radius: 2px;
 }
 /* Turn off buttons */
@@ -2896,7 +2896,7 @@ WEffectChainPresetButton QMenu QAbstractScrollArea QScrollBar::corner,
 WSearchLineEdit QAbstractScrollArea QScrollBar::corner {
   border: 0px;
   border: 0px;
-  background-color: #1e1e1e;
+  background-color: #000000;
 }
 /*********** scrollbars *********************************/
 
@@ -2904,7 +2904,7 @@ WSearchLineEdit QAbstractScrollArea QScrollBar::corner {
 /*********** library search bar *********************************/
 WSearchLineEdit {
   padding: 2px;
-  selection-color: #000000;
+  selection-color: #55ffff;
   selection-background-color: #55ffff;
   }
   WSearchLineEdit:focus {
@@ -2913,7 +2913,7 @@ WSearchLineEdit {
     border-radius: 0px;
   }
   WSearchLineEdit:disabled {
-    background-color: #161617;
+    background-color: #000000;
     /* hide '---' placeholder text */
     color: #161617;
   }
@@ -3006,7 +3006,7 @@ WLibrarySidebar::branch:closed:has-children:has-siblings:!selected {
   WLibrarySidebar::branch:closed:has-children:has-siblings:selected {
     border-image: none;
     image: url(skins:LateNight/neon/style/library_branch_closed_selected.svg);
-    background-color: #333300;
+    background-color: #004455;
   }
 /* open */
 WLibrarySidebar::branch:open:has-children:!has-siblings,
@@ -3019,7 +3019,7 @@ WLibrarySidebar::branch:open:has-children:has-siblings {
   WLibrarySidebar::branch:open:has-children:has-siblings:selected {
     border-image: none;
     image: url(skins:LateNight/neon/style/library_branch_open_selected.svg);
-    background-color: #333300;
+    background-color: #004455;
     }
   /* space left of selected child item */
   WLibrarySidebar::branch:closed:!has-children:!has-siblings:selected,
@@ -3051,7 +3051,7 @@ WEffectChainPresetButton QMenu,
 WEffectChainPresetSelector QAbstractScrollArea,
 WSearchLineEdit QAbstractScrollArea,
 #fadeModeCombobox QAbstractScrollArea {
-  border: 1px solid #111111;
+  border: 1px solid #113333;
   border-radius: 1px;
 }
 
@@ -3128,7 +3128,7 @@ WSearchLineEdit::item:selected,
 #SkinSettingsNumToggleHeader[hover="true"],
 #SkinSettingsMixerToggle[hover="true"],
 #SkinSettingsLabelButton[hover="true"] {
-  background-color: #333300;
+  background-color: #004455;
   border-radius: 1px;
   color: #55ffff;
   /* remove OS focus indicator */
@@ -3137,8 +3137,8 @@ WSearchLineEdit::item:selected,
   WEffectSelector QAbstractItemView,
   WEffectChainPresetSelector QAbstractItemView,
   WSearchLineEdit QAbstractItemView {
-    selection-color: #000000;
-    selection-background-color: #333300;
+    selection-color: #55ffff;
+    selection-background-color: #004455;
     border-radius: 1px;
     border: 0px;
     outline: none;
@@ -3155,7 +3155,7 @@ WSearchLineEdit::item:selected,
   WEffectChainPresetSelector::item:checked:selected,
   WSearchLineEdit::item:checked:selected,
   #fadeModeCombobox::item:checked:selected {
-    background-color: #2f2f2f;
+    background-color: #000000;
     color: #55ffff;
   }
   /* remove OS focus indicator from some buttons */
@@ -3185,8 +3185,8 @@ QPlainTextEdit QMenu::item:disabled {
   QPlainTextEdit QMenu::separator,
   WEffectChainPresetButton QMenu::separator,
   #SkinSettingsSeparator {
-    border-top: 1px solid #000;
-    border-bottom: 1px solid #111111;
+    border-top: 1px solid #0a2222;
+    border-bottom: 1px solid #113333;
   }
   /* use the same color for the vertical separator in Search related menu */
   WSearchRelatedCheckBox {
@@ -3239,7 +3239,7 @@ QPlainTextEdit QMenu::item:disabled {
   }
   WTrackMenu QMenu QCheckBox::indicator:disabled:checked,
   WTrackMenu QMenu QCheckBox::indicator:disabled:unchecked {
-    border: 1px solid #000000;
+    border: 1px solid #0a2222;
   }
 
 /* explicitly remove icons from unchecked items otherwise
